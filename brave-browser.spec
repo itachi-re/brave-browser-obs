@@ -19,7 +19,7 @@
 %global __spec_install_post %{nil}
 
 Name:           brave-browser
-Version:        1.100.59
+Version:        1.100.62
 Release:        1
 Summary:        Brave Web Browser (mirrored binary)
 License:        MPL-2.0
